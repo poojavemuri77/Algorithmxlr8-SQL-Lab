@@ -6,4 +6,5 @@ FROM Scores)
 SELECT name,score 
 from top_score
 where rn <=3
-;
+order by score desc, name;
+
